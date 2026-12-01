@@ -1,0 +1,18 @@
+# Build output
+/target
+
+# Puzzle inputs are copyrighted and must not be redistributed
+/inputs/*
+!/inputs/.gitkeep
+
+# Puzzle examples are part of the puzzle text, so keep them out of git too
+/examples/*
+!/examples/.gitkeep
+
+# Session token for adventofcode.com
+.env
+.env.*
+!.env.example
+
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/
